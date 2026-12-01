@@ -1,0 +1,229 @@
+SUPERSEDED IMPLEMENTATION BRIEF
+
+The original brief below may mention Supabase. That backend choice has been superseded by the project owner’s explicit decision to use Netlify built-in services. The current implementation uses Netlify Database, Netlify Identity, Netlify Blobs and Netlify Functions. Do not switch back to Supabase unless the project owner explicitly asks.
+
+The current source project includes the implementation described in README.md and docs/NETLIFY_CMS_SETUP.md. Use this file as background for content/design intent only.
+
+---
+
+MASTER BUILD PROMPT — LE MINH HUNG PLANNING PORTFOLIO
+====================================================
+
+PROJECT GOAL
+Build and deploy a professional, fully English personal portfolio website for Le Minh Hung, positioned for Junior Strategic Planning, Communication Planning, Marketing Strategy and adjacent Planning roles.
+
+IMPORTANT CONTEXT
+- Existing public portfolio URL: https://implement-task-269b10.netlify.app
+- Existing hosting: Netlify.
+- The current website is a static portfolio with its content stored in a JavaScript data file. It also has a separate local editing workspace, but that workspace is not a true cloud CMS.
+- Preserve and improve the existing portfolio direction and content rather than replacing it with a generic template.
+- The new version should keep the existing Netlify site/domain when deployed to the same Netlify project.
+- All visitor-facing content and interface labels must be in English.
+- Do not invent achievements, client results, campaign performance, responsibilities, dates, or credentials. Clearly label academic projects and proposed campaign ideas.
+
+PRIMARY POSITIONING
+Name: LE MINH HUNG
+Professional descriptor: MARKETING GRADUATE · STRATEGIC & COMMUNICATION PLANNING
+Target roles: Junior Strategic Planner, Junior Communication Planner, Marketing Planner, Planning Executive.
+Core positioning statement: “Turning consumer understanding into clear communication direction.”
+Location: Ho Chi Minh City, Vietnam.
+Email: hunglm364@gmail.com
+LinkedIn URL: Not yet provided; leave an editable blank field or hide the link until supplied.
+Resume URL: Not yet provided; leave an editable blank field or hide the download button until a real CV file is uploaded.
+
+DESIGN DIRECTION
+Create a distinctive editorial-style portfolio: minimalist, thoughtful, strategic, contemporary and professional—not a generic CV template.
+- Warm off-white / paper-like background, dark charcoal typography and restrained terracotta accent (suggested accent #C45D3E).
+- Strong typographic hierarchy, generous whitespace, clean grid, consistent spacing and subtle motion.
+- Use a premium editorial / creative strategy studio visual language.
+- Use responsive layouts for desktop, tablet and mobile.
+- Ensure readable contrast, keyboard accessibility, alt text and visible focus states.
+- Avoid excessive gradients, generic stock imagery, decorative clutter and oversized rounded cards.
+- Use real project visuals supplied by the owner. If an image is not available, use a tasteful designed placeholder rather than inventing real campaign artwork or implying that proposed creative was executed.
+
+PUBLIC WEBSITE INFORMATION ARCHITECTURE
+1. Header / Navigation
+   - Wordmark: LE MINH HUNG
+   - Navigation: About, Approach, Selected Work, Experience, Capabilities, Contact
+   - Optional CTA: View Resume, only when a valid resume file exists.
+2. Hero / Homepage
+   - Name and professional descriptor.
+   - Headline: “Turning consumer understanding into clear communication direction.”
+   - Short intro: “I connect research, audience understanding and creative thinking to shape relevant marketing and communication plans. My experience spans event operations, livestream execution and content development.”
+   - Location: Ho Chi Minh City, Vietnam.
+   - Availability label: “OPEN TO JUNIOR PLANNING & MARKETING OPPORTUNITIES”.
+3. About
+   - Title: “Curious about people. Focused on the why behind the work.”
+   - Body: “I am a Marketing graduate from the University of Economics and Finance (UEF), interested in how brands translate business and audience challenges into meaningful communication. I enjoy exploring consumer behaviour, identifying useful insights and turning them into a clear strategic direction. Alongside academic campaign projects, I have gained hands-on experience supporting events, coordinating livestream operations and creating social content. These roles have helped me understand how a plan moves from a presentation into real execution — and why clarity, collaboration and attention to detail matter.”
+4. Planning Approach
+   Present as four connected stages:
+   - 01 Understand the context: Clarify the business or communication challenge, category dynamics and competitive landscape.
+   - 02 Find the human tension: Explore audience behaviour, needs and barriers to identify a meaningful point of view.
+   - 03 Set the direction: Translate the insight into positioning, a communication idea, message and channel roles.
+   - 04 Connect strategy to action: Shape a practical plan with content directions, activation touchpoints and clear ways to evaluate it.
+5. Selected Work
+   Build project cards and individual case-study detail views/pages. Each case study should support: Overview, Challenge, Research/Insight, Strategic Direction, Proposed Execution, Reflection, Tags, Year, Project Type, Role/Contribution, Images and optional links. Make it explicit whether work is academic, graduation research, a proposal or professional experience.
+6. Experience
+   A clear, chronological, concise experience timeline. Do not inflate operational experience into strategic ownership.
+7. Capabilities
+   Organise capabilities into Strategy & Research, Campaign & Communication, Execution & Collaboration, and Tools. Only show capabilities supported by the owner’s real experience or academic work.
+8. Contact
+   Email CTA, editable LinkedIn URL, optional resume link. Hide empty links rather than displaying dead buttons.
+9. Footer
+   Name, location, copyright year and compact navigation.
+
+PROJECT CONTENT — USE AS STARTING DATA
+A. SUNPLAY · INTEGRATED MARKETING CAMPAIGN
+Category: IMC STRATEGY · ACADEMIC PROJECT
+Year: 2026
+Type: Academic project
+Summary: A summer communication proposal built around accessible sun protection and everyday relevance for young consumers.
+Challenge: Develop an integrated communication direction that makes Sunplay feel approachable to young consumers while reinforcing the importance of daily sun protection.
+Insight: For price-conscious young consumers, sun protection needs to feel both worthwhile and easy to adopt. A relevant message should reduce the sense that skincare is complicated or out of reach.
+Strategy: The proposed direction centred on accessible product value and everyday skin confidence, supported by a clear audience focus and a consistent campaign message.
+Proposed execution: UGC challenge, KOL/KOC content direction, social communication, brand activation and supporting point-of-sale materials. These were developed as strategic recommendations, not claimed as a launched campaign.
+Reflection: This project strengthened the owner’s ability to connect consumer considerations with a campaign platform and a coordinated set of communication touchpoints.
+Suggested tags: Consumer Insight, IMC Planning, KOL/KOC Direction, UGC, Brand Activation.
+
+B. UEF · DIGITAL RECRUITMENT CAMPAIGN
+Category: DIGITAL MARKETING · ACADEMIC PROJECT
+Year: 2025
+Type: Academic project
+Summary: A Facebook-led lead generation plan designed to support prospective students through the university consideration journey.
+Challenge: Create a practical digital recruitment approach that helps prospective students discover programme information and take the next step towards submitting an enquiry.
+Insight: Prospective students need accessible, timely answers while comparing study options. Reducing friction between content discovery and enquiry is important to lead generation.
+Strategy: The proposed journey connected informative social content with Facebook Lead Forms and a Messenger chatbot, using each touchpoint to move audiences from awareness towards enquiry.
+Proposed execution: Content planning, Facebook advertising considerations, livestream support and a lead-generation flow. Any KPI framework is a campaign target, not reported performance.
+Reflection: This project helped connect channel roles, content needs and conversion actions within a focused digital campaign plan.
+Suggested tags: Digital Strategy, Lead Generation, Facebook, Content Planning, Chatbot.
+
+C. E-COMMERCE · PLATFORM & CONSUMER EXPERIENCE RESEARCH
+Category: MARKET RESEARCH · ACADEMIC PROJECT
+Year: 2025
+Type: Academic research
+Summary: A comparative study exploring platform experience, consumer behaviour, shoppertainment and the online customer journey.
+Challenge: Understand how major e-commerce platforms shape shopping experiences and identify factors that can influence consumer evaluation and behaviour.
+Insight: The shopping journey is shaped by more than price or product range; content, platform convenience, trust and interactive experiences also influence how consumers evaluate a purchase.
+Method / strategic analysis: Competitor review, segmentation, consumer behaviour and e-service quality perspectives to organise observations into a structured analysis.
+Output: Platform positioning review, shoppertainment analysis, customer journey observations and sustainability considerations, followed by recommendations based on the research scope.
+Reflection: This project developed research discipline and the ability to structure qualitative observations into useful strategic considerations.
+Suggested tags: Market Research, Consumer Behaviour, Competitor Analysis, Customer Journey.
+
+D. SIHUB · COMMUNICATION FOR INNOVATION EVENTS
+Category: COMMUNICATION STRATEGY · GRADUATION PROJECT
+Year: 2026
+Type: Graduation project
+Summary: Communication recommendations for innovation events, connecting event experience with an integrated audience journey.
+Challenge: Explore how communication can make innovation events more visible, understandable and engaging for relevant audiences.
+Insight: An event is not only a one-day experience. Audience expectations are shaped before attendance, during the event and through post-event communication.
+Strategy: Applied marketing and communication frameworks, including 7Ps, IMC and AISAS, to organise recommendations across the event journey.
+Proposed execution: Considered audience touchpoints, communication channels, message consistency and the role of event experience. Recommendations were developed as an academic project informed by the SIHUB context.
+Reflection: This project helped connect service marketing, audience journeys and integrated communication planning in an event context.
+Suggested tags: Event Marketing, IMC, 7Ps, AISAS, Communication Planning.
+
+PROFESSIONAL EXPERIENCE — USE CAREFUL, FACTUAL WORDING
+1. Event Intern · Event Operations & Communication Support
+   Organisation: Startup and Innovation Hub of Ho Chi Minh City (SIHUB)
+   Current display period: 2025 — 2026 (keep editable; owner should verify exact dates)
+   Description: Supported the preparation and on-site operation of events and programmes, coordinated operational tasks with internal teams and partners, guided attendees and helped resolve issues during delivery.
+2. Livestream Operations
+   Organisation: Cross Ease Agency
+   Current display period: 2026 (keep editable; owner should verify exact dates because CV versions have differed)
+   Description: Supported livestream campaign operations by coordinating with hosts and internal teams, monitoring run-of-show progress, managing product pinning and responding to operational issues in real time.
+3. Livestream Host
+   Organisation: P-EMIC
+   Current display period: 2025 — 2026 (editable; verify exact dates)
+   Description: Hosted TikTok livestream sessions to introduce products, interacted with viewers and adapted product communication based on audience questions and engagement.
+4. Sales Associate
+   Organisation: HẠC – Natural Beauty Care
+   Current display period: 2024 — 2025 (editable; verify exact dates)
+   Description: Advised customers, including international visitors, supported product presentation and adapted communication to different customer needs.
+5. Freelance Content Creator
+   Organisation: Independent
+   Period: Freelance
+   Description: Planned weekly and monthly social content, created day-to-day Facebook and Instagram posts, developed simple visuals and maintained publishing schedules.
+
+CAPABILITIES — STARTING DATA
+Strategy & Research:
+- Market & competitor research
+- Consumer behaviour analysis
+- Insight development
+- Campaign planning
+- Communication direction
+- Content direction
+Execution & Collaboration:
+- Project coordination
+- Event operations
+- Livestream operations
+- Cross-functional collaboration
+- Content creation
+- KOL/KOC concept development (academic/project-based; do not claim professional booking experience)
+Tools:
+- Microsoft Excel
+- PowerPoint
+- Canva
+- CapCut
+- Microsoft Office
+Do not label Excel as advanced unless the owner confirms the proficiency level. Do not claim hands-on CRM administration, media buying, professional KOL/KOC booking, or direct client pitching unless later verified.
+
+CRITICAL NEW FEATURE — REAL ONLINE CMS / ADMIN DASHBOARD
+The user wants to edit the portfolio online after deployment without redeploying the Netlify site for ordinary content changes.
+Build a secure private admin area, e.g. /admin, backed by Supabase:
+- Supabase Auth for administrator sign-in.
+- Supabase Database for portfolio content.
+- Supabase Storage for uploading and managing project images / resume files.
+- Admin-only access to create, edit, delete, reorder, hide/show and publish profile fields, page sections, planning approach steps, projects/case-study sections, experience, capabilities, contact details, theme settings and media.
+- Include Save Draft, Preview Draft and Publish actions.
+- The public website must read only the published content. Visitors must never be able to read drafts or access admin write operations.
+- Publishing content must update the database and become visible on the public site without a Netlify redeploy. A page refresh or reasonable cache refresh should show the latest published content.
+- Admin route must require authentication. Do not rely on a hidden URL as security.
+- Implement Supabase Row Level Security (RLS) correctly. Public users may read only published content. Only the verified admin account(s) may write drafts, publish content or upload/delete media.
+- Never expose the Supabase service_role key or any secret in browser code. Only the public anon/publishable key may be used client-side, protected by strict RLS policies.
+- Read Supabase credentials from environment variables such as SUPABASE_URL and SUPABASE_ANON_KEY. Provide an .env.example with placeholders, never real secrets.
+- Provide SQL migration/schema and a clear setup guide explaining how to create the Supabase project, set up Auth, create tables/buckets, configure RLS and set Netlify environment variables.
+- Include a backup/export tool for portfolio content (JSON) and a restore/import option for the admin.
+- Include useful error, loading, empty and success states. Confirm before destructive delete actions.
+- Keep the admin interface clean and practical, not a public part of the portfolio navigation.
+- If the admin dashboard or database is unavailable, the published public portfolio should fail gracefully and must not expose draft data.
+
+SUGGESTED DATA MODEL
+Use a maintainable schema. One acceptable approach is:
+- portfolio_drafts: admin-only JSONB draft content.
+- portfolio_published: public-readable JSONB published content, writable only by admins.
+- media bucket: public read for published asset URLs; write/delete restricted to authenticated admin(s).
+- optional audit/version table for publish history and rollback.
+Use strict RLS policies and document how the owner’s Auth user ID is authorised as an admin. Alternative normalized tables are acceptable if they provide equivalent controls and functionality.
+
+TECHNICAL / NETLIFY REQUIREMENTS
+- Host the public site and admin frontend on the existing Netlify project.
+- Include netlify.toml with suitable redirects/headers if required.
+- Provide a correct build command and publish directory if using a framework (e.g. Vite); do not guess. If it remains a static project, document that no build command is required.
+- Ensure /admin loads correctly on direct navigation and refresh.
+- Configure all Supabase environment variables in Netlify, not in committed source files.
+- Provide a preview/staging path if practical.
+- Add page title, meta description, Open Graph tags, favicon and basic SEO.
+- Optimise images and avoid unnecessary large dependencies.
+- Do not include local workspace files, private backups, .env files or secrets in the public deployment.
+
+ACCEPTANCE TESTS BEFORE DEPLOYMENT
+1. Public homepage works on desktop and mobile.
+2. All navigation links and project detail views work.
+3. All site text is in English and has been proofread.
+4. Academic / proposed work is clearly labelled; no fabricated metrics or results.
+5. Empty LinkedIn and resume links are hidden or shown as editable placeholders only in admin.
+6. /admin requires sign-in and cannot be used by unauthorised visitors.
+7. An admin can edit About, add/edit/reorder a project, change an image, save a draft, preview and publish.
+8. After publishing, a visitor sees the new content without a Netlify redeploy.
+9. A public visitor cannot read draft content or modify any data.
+10. RLS, Storage policies, environment variables and secret handling have been reviewed.
+11. Provide the final source code, deployment folder, Supabase SQL/setup guide and concise owner instructions.
+
+DELIVERABLES
+- Complete source code.
+- Public portfolio website.
+- Private /admin CMS dashboard.
+- Supabase schema / SQL and setup instructions.
+- .env.example with placeholders only.
+- Netlify configuration and deployment instructions.
+- Short owner guide: how to log in, edit, preview, publish, upload images and back up content.
+- Do not claim the CMS is live until Supabase credentials, policies, administrator account and Netlify environment variables have actually been configured and tested.

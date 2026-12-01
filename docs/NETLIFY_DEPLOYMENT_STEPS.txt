@@ -1,0 +1,33 @@
+LE MINH HUNG PLANNING PORTFOLIO — DEPLOYMENT
+
+This is a full Vite + Netlify Functions + Netlify Database + Netlify Identity + Netlify Blobs source project.
+Do NOT use a manual static drag-and-drop upload of only index.html or dist for the CMS deployment.
+
+RECOMMENDED: connect the complete source folder to a Git repository and connect that repository to the existing Netlify project.
+
+Build settings from netlify.toml:
+- Build command: npm run build
+- Publish directory: dist
+- Functions directory: netlify/functions
+- Node: 22
+
+CLI alternative (Node 22 installed):
+1. Open a terminal in the project root.
+2. Run: npm ci
+3. Install Netlify CLI: npm install --global netlify-cli@26
+4. Run: netlify login
+5. Run: netlify link (select the existing project)
+6. Run: netlify deploy --build --prod
+
+ONE-TIME SERVICES SETUP:
+1. Data & Storage > Database: create/enable the Netlify Database if it is not provisioned automatically.
+2. Project configuration > Identity: Enable Identity.
+3. Set registration to Invite only.
+4. Invite your own email, assign the user the `admin` role, accept the invitation at /admin/ and choose a password.
+5. If you assigned the role after signing in, sign out and sign in again.
+6. Sign in to /admin/, review the starter content, upload verified project assets and publish the first snapshot.
+
+After the site is deployed and configured, use /admin/ for content changes. Save and Publish update database content and do not require a new Netlify deployment. Deploy again only for code, style, route, dependency or database migration changes.
+
+NETLIFY DATABASE USES CREDITS FOR COMPUTE/BANDWIDTH. Check the current account plan/usage before enabling it.
+See docs/NETLIFY_CMS_SETUP.md for setup and troubleshooting.

@@ -1,0 +1,44 @@
+LE MINH HUNG — PLANNING PORTFOLIO + CMS
+
+WHAT THIS PACKAGE CONTAINS
+- Public English-language planning portfolio at /
+- Case-study pages at /work/:slug
+- Private admin workspace at /admin/
+- Netlify Functions, Database schema/migration, Identity integration and Blobs media handling
+- Original static portfolio preserved under legacy/original-static-site/
+
+IMPORTANT: THIS IS A FULL-STACK SOURCE PROJECT
+Do NOT upload this ZIP using Netlify's static drag-and-drop deploy. That method does not build and configure the Functions/database migrations required by the CMS.
+
+DEPLOY THE SOURCE ONCE
+Recommended: push this complete folder to a Git repository and connect that repository to the existing Netlify site (implement-task-269b10). Keep the included netlify.toml settings:
+- Build command: npm run build
+- Publish directory: dist
+- Functions directory: netlify/functions
+- Node.js: 22
+
+Alternative: use Netlify CLI from this folder with Node.js 22:
+  npm ci
+  npm install --global netlify-cli@26
+  netlify login
+  netlify link
+  netlify deploy --build --prod
+
+ONE-TIME NETLIFY CONFIGURATION
+1. Check your Netlify plan/credit usage before enabling Netlify Database. Database compute and bandwidth consume credits.
+2. Enable/provision Netlify Database for the project. The migration under netlify/database/migrations is applied as part of the deploy lifecycle.
+3. Enable Netlify Identity.
+4. Set registration to Invite only.
+5. Invite your own email and assign the `admin` role in the Identity user details.
+6. Accept the invite through https://YOUR-SITE.netlify.app/admin/ and set a password.
+7. Sign in at /admin/, review the seeded content, upload your actual images/resume and Publish the first snapshot.
+
+AFTER SETUP
+- Edit and save content at /admin/.
+- Preview draft in the browser.
+- Publish creates a new database snapshot and refreshes the content cache.
+- Routine content/image changes do not require a new Netlify deployment.
+- A new deployment is needed for code, styles, routes, dependencies or database migration changes.
+
+VERIFICATION LIMITATIONS
+The source has passed JavaScript syntax checks, TypeScript syntax transpilation, TOML parsing and package-lock consistency checks. A full dependency installation/build and live Netlify integration tests were not possible in the authoring environment because the npm registry could not be reached. Follow docs/IMPLEMENTATION_STATUS.md and docs/NETLIFY_CMS_SETUP.md; do not treat the CMS as production-ready until the Deploy Preview checks pass.
